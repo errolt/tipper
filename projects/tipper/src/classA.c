@@ -268,7 +268,7 @@ void write_i2c(int8_t chip_address,int8_t address, int8_t data)
  */
 static void Decode_acc(accf *data,acc_decs *out)
 {
-    out->Angle = atan2f((data->Y),(data->Z))*180/3.141592653589793238462643383279502884;
+    out->Angle = atan2f((data->X),(data->Z))*180/3.141592653589793238462643383279502884;
     out->Temperature=(acc_data[filter_len].T )/340 + 43.5;
     //out->Temperature=(acc_data[filter_len].T )/321 + 21;
     float angle0=sinf(calib[0].angle/180*M_PI);

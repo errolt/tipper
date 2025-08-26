@@ -57,7 +57,8 @@ uint8_t dev_addr = BME280_I2C_ADDR_PRIM;
 /*!
  * Defines the application data transmission duty cycle. 1h, value in [ms].
  */
-#define APP_TX_DUTYCYCLE                            3600000
+#define APP_TX_DUTYCYCLE                            900000
+#include "Commissioning.h"
 
 /*!
  * Defines a random delay for application data transmission duty cycle. 1s,

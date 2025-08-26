@@ -39,7 +39,7 @@ $(PROJECT)_LIBS := $(TREMO_SDK_PATH)/drivers/crypto/lib/libcrypto.a
 $(PROJECT)_LINK_LD := cfg/gcc.ld
 
 # please change the settings to download the app
-#SERIAL_PORT        :=
+SERIAL_PORT        := /dev/ttyUSB2
 #SERIAL_BAUDRATE    :=
 #$(PROJECT)_ADDRESS :=
 
