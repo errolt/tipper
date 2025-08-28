@@ -1,0 +1,10 @@
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.makefile-tools",
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/errol/git/tipper/projects/enviro/out",
+            "binaryPath": "/home/errol/git/tipper/projects/enviro/out/enviro.elf",
+            "binaryArgs": []
+        }
+    ]
+}
