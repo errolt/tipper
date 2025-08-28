@@ -27,7 +27,8 @@ $(PROJECT)_INC_PATH := inc \
     $(TREMO_SDK_PATH)/lora/radio \
     $(TREMO_SDK_PATH)/lora/radio/sx126x \
     $(TREMO_SDK_PATH)/lora/mac \
-    $(TREMO_SDK_PATH)/lora/mac/region
+    $(TREMO_SDK_PATH)/lora/mac/region \
+    $(TREMO_SDK_PATH)/tools/toolchain/lib/gcc/arm-none-eabi/9.3.1/include/
 
 $(PROJECT)_CFLAGS  := -fno-math-errno -Wall -Os -ffunction-sections -mfpu=fpv4-sp-d16 -mfloat-abi=softfp -fsingle-precision-constant -std=gnu99 -fno-builtin-printf -fno-builtin-sprintf -fno-builtin-snprintf
 $(PROJECT)_DEFINES := -DCONFIG_DEBUG_UART=UART0 -DREGION_EU868 -D__USE_MISC
